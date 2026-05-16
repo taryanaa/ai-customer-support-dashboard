@@ -1,0 +1,8 @@
+{
+  "name": "AI Customer Support Dashboard",
+  "description": "Professional SaaS dashboard for AI-powered customer support with PDF knowledge base, RAG chat, ticketing system, and real-time analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
